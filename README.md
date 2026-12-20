@@ -73,10 +73,10 @@ One sentence in, a fine-tuned YOLO vision model out, tested on your own camera. 
 </td>
 <td width="50%" valign="top">
 
-### 🎬 [UNFLAT / No Slop Allowed](https://github.com/kwerui/no-slop-allowed)
-**36 Labs × fal hackathon · renderer**
+### 🎬 [UNFLAT / No Slop Allowed](https://github.com/Dart6y/no-slop-allowed)
+**36 Labs × fal hackathon · main engineer**
 
-Turns a product brief into a finished AI video ad with no human in the loop. I built the FFmpeg renderer with automated quality checks, and a stabiliser that cut camera shake by 95.5% with no crop.
+Turns a product brief into a finished AI video ad with no human in the loop. I wrote about half the hackathon code (the FFmpeg renderer with automated QC, the creative studio and the backend API), then kept building: **290+ commits and ~90% of the project's source code**, including a stabiliser that cuts camera shake by 95.5% with no crop.
 
 `Python` `FFmpeg` `fal` `Generative video`
 
