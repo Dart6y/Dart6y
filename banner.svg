@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1215"/>
+      <stop offset="1" stop-color="#101d1a"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fd96b" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#8fd96b" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8fd96b" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8fd96b" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <style>
+      .name{font:700 52px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#f2f7f3;letter-spacing:-0.5px}
+      .role{font:600 24px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#8fd96b}
+      .tag{font:400 19px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#a9b8b1}
+      .mono{font:500 14px 'SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#8fd96b;fill-opacity:0.75}
+      .sweep{animation:sweep 6s ease-in-out infinite}
+      @keyframes sweep{0%{transform:translateX(-400px)}100%{transform:translateX(1200px)}}
+      .ring{fill:none;stroke:#8fd96b;stroke-width:2;transform-origin:1010px 150px;animation:pulse 3.6s ease-out infinite}
+      .r2{animation-delay:1.2s}.r3{animation-delay:2.4s}
+      @keyframes pulse{0%{transform:scale(0.25);stroke-opacity:0.9}100%{transform:scale(1);stroke-opacity:0}}
+      @media (prefers-reduced-motion: reduce){.sweep,.ring{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect class="sweep" x="0" y="0" width="400" height="300" fill="url(#scan)"/>
+
+  <!-- signal / sensing motif -->
+  <circle class="ring" cx="1010" cy="150" r="120"/>
+  <circle class="ring r2" cx="1010" cy="150" r="120"/>
+  <circle class="ring r3" cx="1010" cy="150" r="120"/>
+  <path d="M1010 112 l34 14 v26 c0 24 -15 40 -34 48 c-19 -8 -34 -24 -34 -48 v-26 z" fill="#0b1215" stroke="#8fd96b" stroke-width="2.5"/>
+  <path d="M996 150 l10 10 l18 -20" fill="none" stroke="#8fd96b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="70" y="76" class="mono">$ whoami</text>
+  <text x="70" y="140" class="name">Damir Artykbayev</text>
+  <text x="70" y="184" class="role">Cyber Security  ×  AI Systems  ×  Creative Engineering</text>
+  <text x="70" y="226" class="tag">I find where AI and security systems fail, and make the findings impossible to miss.</text>
+  <rect x="70" y="250" width="60" height="4" rx="2" fill="#8fd96b"/>
+</svg>
