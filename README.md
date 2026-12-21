@@ -122,7 +122,7 @@ An air-quality monitoring concept built on IoT sensors, 5G and Huawei Cloud. I l
 ## 📫 Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/damir-artykbayev-a99159263"><img src="https://img.shields.io/badge/LinkedIn-Damir_Artykbayev-0b1215?style=for-the-badge&logo=linkedin&logoColor=8fd96b" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/damir-artykbayev"><img src="https://img.shields.io/badge/LinkedIn-Damir_Artykbayev-0b1215?style=for-the-badge&logo=linkedin&logoColor=8fd96b" alt="LinkedIn"/></a>
   <a href="https://dart6y.github.io/"><img src="https://img.shields.io/badge/Portfolio-dart6y.github.io-0b1215?style=for-the-badge&logo=githubpages&logoColor=8fd96b" alt="Portfolio"/></a>
 </p>
 
